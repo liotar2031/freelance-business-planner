@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://freelance-business-planner.craftplanner.workers.dev/sitemap.xml

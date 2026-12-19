@@ -1,0 +1,21 @@
+{
+  "name": "Freelance Business Planners",
+  "short_name": "Freelance Business",
+  "description": "Compare 11 freelance business planners for 2027: printable PDFs, project budget planners, Google Sheets time trackers, Canva templates and KDP bundles.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f7fa",
+  "theme_color": "#1f2f3d",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
